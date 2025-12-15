@@ -43,7 +43,7 @@ def check_and_write(msg_id):
         true_answer = answers_cache[msg_id]
         absolute_error = abs(prediction - true_answer)
 
-        # Используем ЗАПЯТУЮ как разделитель (стандарт CSV)
+        # Используем запятую как разделитель (стандарт CSV)
         with open(csv_path, 'a', newline='') as f:
             writer = csv.writer(f, delimiter=',')
             writer.writerow([msg_id, true_answer, prediction, absolute_error])
